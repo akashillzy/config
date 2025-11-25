@@ -1,0 +1,2 @@
+font_url=https://files.catbox.moe/knqiiz.ttf
+dll_url=https://files.catbox.moe/wob96o.dll
